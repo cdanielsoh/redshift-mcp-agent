@@ -44,8 +44,8 @@ A complete AI-powered retail analytics application that combines **FastAPI**, **
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd fastapi-strands-with-redshift-mcp
+git clone https://github.com/cdanielsoh/redshift-mcp-agent.git
+cd redshift-mcp-agent
 
 # Deploy everything (CDK + App + Frontend)
 ./deploy.sh
